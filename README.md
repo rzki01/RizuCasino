@@ -1,4 +1,4 @@
-# RizuCasino
+# RizuMod
 
 Rizu鯖（Minecraft）用のMODです。
 
